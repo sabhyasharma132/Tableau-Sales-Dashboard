@@ -23,4 +23,5 @@ This interactive Tableau dashboard analyzes HR data to help understand employee 
 - HR Tableau.twb
 - Data Set.csv
 - HR dashboard.png
-- Screenshot 2.png
+- ## 📊 Dashboard Preview
+- HR Analytics Dashboard
